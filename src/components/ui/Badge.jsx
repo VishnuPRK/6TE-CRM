@@ -1,0 +1,4 @@
+/** tone: info | success | danger | warning | neutral */
+export function Badge({ tone = 'neutral', children }) {
+  return <span className={`badge badge--${tone}`}>{children}</span>;
+}

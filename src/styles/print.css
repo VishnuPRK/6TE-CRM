@@ -1,0 +1,39 @@
+/* "Export PDF" prints the current page; these rules keep only the report content. */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+
+  body {
+    background: #fff;
+    font-size: 11px;
+  }
+
+  .app__sidebar,
+  .topbar,
+  .mobile-nav,
+  .no-print,
+  .toasts {
+    display: none !important;
+  }
+
+  .app__content {
+    max-width: none;
+    padding: 0;
+  }
+
+  .card {
+    border: 1px solid #ddd;
+    break-inside: avoid;
+  }
+
+  .table-wrap {
+    overflow: visible;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

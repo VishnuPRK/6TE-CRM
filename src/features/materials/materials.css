@@ -1,0 +1,35 @@
+.balance-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.after-move {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.after-move__box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: 12px;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+}
+
+.after-move__box span {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.after-move__box strong {
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
